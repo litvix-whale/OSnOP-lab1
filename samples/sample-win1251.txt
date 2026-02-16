@@ -1,0 +1,15 @@
+Лабораторна робота 1: перевірка Windows-1251
+
+Це другий тестовий файл, зміст якого відрізняється від UTF-8 прикладу.
+Його буде перекодовано у Windows-1251 для експериментів з ANSI/ASCII варіантом.
+Текст містить українські та латинські символи, розділові знаки і кілька абзаців.
+
+English note for readability tests:
+When this file is opened with the wrong encoding,
+Cyrillic letters may look broken.
+Switch encoding to Windows-1251 and reload the file.
+
+Підсумок:
+Редактор має дозволити внести зміни,
+виконати "Зберегти" або "Зберегти як...",
+а також перевести текст у UTF-8 за потреби.

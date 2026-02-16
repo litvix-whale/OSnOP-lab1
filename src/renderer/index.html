@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OSnOP Lab1 Text Editor</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <button id="open-btn">Відкрити файл</button>
+      <button id="save-btn">Зберегти</button>
+      <button id="save-as-btn">Зберегти як...</button>
+      <label for="encoding-select">Кодування:</label>
+      <select id="encoding-select">
+        <option value="utf8" selected>Unicode UTF-8</option>
+        <option value="win1251">ASCII (Windows-1251)</option>
+      </select>
+      <button id="reload-btn">Перечитати в цьому кодуванні</button>
+    </header>
+
+    <main class="editor-wrap">
+      <textarea
+        id="editor"
+        spellcheck="false"
+        placeholder="Відкрийте текстовий файл..."
+      ></textarea>
+    </main>
+
+    <footer class="status-bar">
+      <span id="file-path">Файл не вибрано</span>
+      <span id="status"></span>
+    </footer>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
